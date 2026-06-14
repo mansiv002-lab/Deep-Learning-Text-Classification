@@ -1,0 +1,85 @@
+# Deep Learning Text Classification Project
+
+## Project Overview
+
+This project implements a Deep Learning-based Text Classification model using TensorFlow and Keras. The model is trained on the IMDB Movie Reviews dataset to classify reviews as Positive or Negative.
+
+## Objective
+
+To build, train, evaluate, and save a deep learning model for sentiment analysis using Natural Language Processing (NLP) techniques.
+
+## Technologies Used
+
+* Python
+* TensorFlow
+* Keras
+* Matplotlib
+* Scikit-learn
+
+## Dataset
+
+IMDB Movie Reviews Dataset
+
+The dataset contains movie reviews labeled as:
+
+* Positive
+* Negative
+
+## Features
+
+* Text preprocessing and tokenization
+* Sequence padding
+* Deep learning model development
+* Model training and validation
+* Performance evaluation
+* Model saving for future inference
+
+## Installation
+
+Install the required libraries:
+
+```bash
+pip install tensorflow pandas matplotlib scikit-learn
+```
+
+## How to Run
+
+Run the project using:
+
+```bash
+python deep_learning_project.py
+```
+
+## Model Architecture
+
+* Embedding Layer
+* Global Average Pooling Layer
+* Dense Layer (ReLU)
+* Output Layer (Sigmoid)
+
+## Results
+
+* Successfully trained on the IMDB dataset
+* Achieved approximately 87.68% test accuracy
+* Generated training and validation accuracy metrics
+
+## Output Files
+
+* deep_learning_project.py
+* sentiment_model.h5
+* Project Report (PDF)
+* Screenshots of Training and Results
+
+## Future Improvements
+
+* Hyperparameter tuning
+* Larger datasets
+* Advanced NLP models such as LSTM and Transformers
+
+## Author
+
+Mansi Verma
+
+## Internship Project
+
+Submitted as part of the Alfido Tech Internship Program.
